@@ -1,7 +1,7 @@
 /* 食材营养数据库
  * schemaVersion: 2
  * 营养数值基准：克类每100g，牛奶类每100ml，鸡蛋类每个
- * count 表示该营养项目是否纳入计算；null/false 项目显示“不计”
+ * count 表示该营养项目是否纳入计算；不计项目在界面显示“不计”
  * carbType 为便于记录的食物分类，不代表精确 GI；实际血糖反应受烹调和搭配影响
  * 牛奶、燕麦、酸奶数值按用户提供的包装营养标签；其他为常见食物成分估算值
  */
@@ -22,7 +22,7 @@ window.FOOD_DATABASE = {
       "kcal": true,
       "protein": true,
       "fat": true,
-      "carbs": true
+      "carbs": false
     },
     "carbType": null
   },
@@ -39,7 +39,7 @@ window.FOOD_DATABASE = {
       "kcal": true,
       "protein": true,
       "fat": true,
-      "carbs": true
+      "carbs": false
     },
     "carbType": null
   },
@@ -56,7 +56,7 @@ window.FOOD_DATABASE = {
       "kcal": true,
       "protein": true,
       "fat": true,
-      "carbs": true
+      "carbs": false
     },
     "carbType": null
   },
@@ -73,7 +73,7 @@ window.FOOD_DATABASE = {
       "kcal": true,
       "protein": true,
       "fat": true,
-      "carbs": true
+      "carbs": false
     },
     "carbType": null
   },
@@ -90,7 +90,7 @@ window.FOOD_DATABASE = {
       "kcal": true,
       "protein": true,
       "fat": true,
-      "carbs": true
+      "carbs": false
     },
     "carbType": null
   },
@@ -107,7 +107,7 @@ window.FOOD_DATABASE = {
       "kcal": true,
       "protein": true,
       "fat": true,
-      "carbs": true
+      "carbs": false
     },
     "carbType": null
   },
@@ -124,7 +124,7 @@ window.FOOD_DATABASE = {
       "kcal": true,
       "protein": true,
       "fat": true,
-      "carbs": true
+      "carbs": false
     },
     "carbType": null
   },
@@ -141,7 +141,7 @@ window.FOOD_DATABASE = {
       "kcal": true,
       "protein": true,
       "fat": true,
-      "carbs": true
+      "carbs": false
     },
     "carbType": null
   },
@@ -158,7 +158,7 @@ window.FOOD_DATABASE = {
       "kcal": true,
       "protein": true,
       "fat": true,
-      "carbs": true
+      "carbs": false
     },
     "carbType": null
   },
@@ -175,7 +175,7 @@ window.FOOD_DATABASE = {
       "kcal": true,
       "protein": true,
       "fat": true,
-      "carbs": true
+      "carbs": false
     },
     "carbType": null
   },
@@ -192,7 +192,7 @@ window.FOOD_DATABASE = {
       "kcal": true,
       "protein": true,
       "fat": true,
-      "carbs": true
+      "carbs": false
     },
     "carbType": null
   },
