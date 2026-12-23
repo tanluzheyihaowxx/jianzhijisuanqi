@@ -17,12 +17,12 @@ public class MainActivity extends Activity {
         super.onCreate(savedInstanceState);
         Window window = getWindow();
         window.setStatusBarColor(Color.rgb(245, 246, 240));
-        window.setNavigationBarColor(Color.rgb(242, 248, 253));
+        window.setNavigationBarColor(Color.rgb(245, 246, 240));
         window.getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR
                 | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
 
         WebView web = new WebView(this);
-        web.setBackgroundColor(Color.rgb(242, 248, 253));
+        web.setBackgroundColor(Color.rgb(245, 246, 240));
         web.getSettings().setJavaScriptEnabled(true);
         web.getSettings().setDomStorageEnabled(true);
         web.setWebViewClient(new WebViewClient());
